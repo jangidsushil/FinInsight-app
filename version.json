@@ -1,0 +1,8 @@
+{
+ "versionCode": 701,
+ "versionName": "2.0.70",
+ "apk": "FinInsight.apk",
+ "sha256": "d3774eede7364dc95ded63ff9aa3687c071118131d65b0887ff801f50cf19cc5",
+ "size": 33083937,
+ "notes": "• People you pay by UPI with no shop name (the ironing lady, the grocer, a helper): tag them once with who they are and a category, and every payment to them follows. One person's name written two ways (\"Sunitadevi\", \"Sunita Devi\") is one person. New category: Household help, and you can make your own category from the Tag sheet.\n• Payments counted from a UPI app's notification are marked \"no bank SMS yet\" until the bank's SMS comes, and still count once. Google Pay's pocket-money payments are named, and its offers are ignored. Some apps, Google Pay among them, show no notification for a payment you send: those count from the bank's SMS.\n• Scam Shield flags far fewer genuine messages (delivery codes, airline and Jio messages), and earlier flags are checked again when it improves.\n• The ☰ menu shows a number when the app's notifications or payment notifications are off, and takes you to the switch.\n• The money score says what it needs when your income isn't known, with \"Add your income\". Home's figures fit at the largest text size, and Home opens faster.\n• Clearer numbers: ₹92K, not ₹92.0K; \"under 1%\" for small shares; long category names wrap; Reports' Card and Export buttons are labelled; the PDF report keeps its sections together.\n• Privacy names the ad network (Unity Ads) and what it receives to show an ad: your phone's model, its network and the app's version, never your messages or money."
+}
